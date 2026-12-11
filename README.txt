@@ -1,4 +1,5 @@
-考勤紀錄大師 V1.0
+考勤紀錄大師 V2.0｜手機介面重製
+先於 V1.0 匯出 JSON 備份。將本 ZIP 六個檔案覆蓋原 attendance-master repository 根目錄，提交並等待 Pages 部署。原網址與本機資料鍵不變。
 1. GitHub 建立新公開 repository：attendance-master（不要覆蓋 shift-audit）。
 2. 解壓縮 ZIP，上傳本資料夾內全部檔案至根目錄，Commit changes。
 3. Settings → Pages → Deploy from a branch → main → / (root) → Save。
